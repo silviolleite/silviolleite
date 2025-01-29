@@ -1,8 +1,8 @@
 ### About Me
 
-Silvio Leite is Principal Engineer at [Olist](https://www.olist.com). With +20 years of experience he specializes in software development. Nowadays Silvio spend most of his time helping the Olist to be the greatest merchant in the world.
+Silvio Leite is Principal Engineer MSR at [Olist](https://www.olist.com). With +20 years of experience he specializes in software development. Nowadays Silvio spend most of his time helping the Olist to be the greatest merchant in the world.
 
-While not working he loves barbecuing on his backyard with his family and friends, where he gets the chance to talk about anything that is not IT related. He lives in Guaratinguetá, SP, Brazil with his wife and his daugthers. Follow Silvio on Twitter: [@silviolleite_](https://twitter.com/silviolleite_)
+While not working he loves barbecuing on his backyard with his family and friends, where he gets the chance to talk about anything that is not IT related. He lives in Guaratinguetá, SP, Brazil with his wife and his daugthers.
 
 <p align="center">
   <a href="https://github.com/silviolleite?tab=repositories">
