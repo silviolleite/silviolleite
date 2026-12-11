@@ -23,19 +23,12 @@ Over the years, I've led the design of critical systems, improving throughput, r
 ### 👨‍👩‍👧‍👧 Beyond code
 I enjoy spending time with my family, hosting barbecues, and staying away from screens whenever I can.
 
-<p align="center">
+<div align="center">
   <a href="https://github.com/silviolleite?tab=repositories">
-    <img
-      align="center"
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=silviolleite&layout=compact"
-    />
+    <img height="165" src="./assets/github-stats.svg" alt="GitHub Status" />
   </a>
   <a href="https://github.com/silviolleite?tab=repositories">
-    <img
-      align="center"
-      height="165"
-      src="https://github-readme-stats.vercel.app/api?username=silviolleite&count_private=true&show_icons=true&custom_title=Github%20Status&hide=issues"
-    />
+    <img height="165" src="./assets/top-langs.svg" alt="Top Languages" />
   </a>
-</p>
+</div>
 
