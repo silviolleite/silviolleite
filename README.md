@@ -25,10 +25,10 @@ I enjoy spending time with my family, hosting barbecues, and staying away from s
 
 <div align="center">
   <a href="https://github.com/silviolleite?tab=repositories">
-    <img height="165" src="./assets/github-stats.svg" alt="GitHub Status" />
+    <img height="165" src="https://github-stats-extended.vercel.app/api?username=silviolleite&show_icons=true&custom_title=Github%20Status&hide=issues" alt="GitHub Status" />
   </a>
   <a href="https://github.com/silviolleite?tab=repositories">
-    <img height="165" src="./assets/top-langs.svg" alt="Top Languages" />
+    <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=silviolleite&layout=compact" alt="Top Languages" />
   </a>
 </div>
 
