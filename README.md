@@ -31,4 +31,3 @@ I enjoy spending time with my family, hosting barbecues, and staying away from s
     <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=silviolleite&layout=compact" alt="Top Languages" />
   </a>
 </div>
-
